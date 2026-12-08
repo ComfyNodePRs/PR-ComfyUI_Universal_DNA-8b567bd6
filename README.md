@@ -10,6 +10,8 @@ Buy me a coffee [![Support SypherVos on Ko-fi](https://ko-fi.com/syphervos)](htt
 * **Universal DNA Schema Builder:** Uses a local LLM (LM Studio / OpenAI-compatible API) to invent new `.json` genetic schemas from plain English.
 * **Image to DNA Genome Allocator:** Scans any input image (with optional Florence-2 captioning), auto-detects the matching schema, and outputs a breedable DNA string.
 
+* Sample workflow included
+
 ## Installation
 1. Clone into your `ComfyUI/custom_nodes/` folder:
    ```bash
