@@ -13,4 +13,4 @@ Procedural genetics, Mendelian/Codominant trait breeding, AI schema generation, 
 ## Installation
 1. Clone into your `ComfyUI/custom_nodes/` folder:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Syphervos/ComfyUI_Universal_DNA.git
