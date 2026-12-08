@@ -1,0 +1,69 @@
+{
+    "schema_name": "Bioluminescent Fantasy Flora",
+    "base_subject": "fantasy botanical plant specimen",
+    "style_prefix": "3D game asset render of a single isolated",
+    "style_suffix": "no pot, exposed gnarled root base, centered full plant view, clean silhouette, solid neutral light-gray background, soft even studio lighting, high detail",
+    "negative_prompt": "pot, planter, vase, soil, dirt, ground, grass, background scenery, text, watermark, multiple plants, cropped, blurry, harsh shadows",
+    "epistasis_rules": [
+      {
+        "trigger_locus": "EPI",
+        "trigger_genotype": "mm",
+        "masks_loci": ["PIG", "BLM"],
+        "forced_prompt": "pure ghostly albino white coloration, translucent porcelain leaves and stem"
+      }
+    ],
+    "loci": {
+      "STM": {
+        "type": "codominant",
+        "default": "Ww",
+        "alleles": {
+          "WW": "thick twisted spiral vine stem with woody bark ridges",
+          "SS": "tall upright segmented bamboo-like stalk with swollen nodes",
+          "WS": "braided dual-stalk stem spiraling around a rigid central core",
+          "Ww": "thick twisted spiral vine stem with woody bark ridges",
+          "ww": "tall upright segmented bamboo-like stalk with swollen nodes"
+        }
+      },
+      "LEAF": {
+        "type": "mendelian",
+        "default": "Ss",
+        "dominant_allele": "S",
+        "dominant_label": "Broad Velvety Leaves",
+        "dominant_prompt": "broad velvety heart-shaped leaves with deep ribs",
+        "recessive_label": "Serrated Crystalline Fronds",
+        "recessive_prompt": "sharp serrated fern-like crystalline fronds"
+      },
+      "BLM": {
+        "type": "codominant",
+        "default": "LL",
+        "alleles": {
+          "LL": "crowned with a large cup-shaped lotus blossom",
+          "CC": "topped with hanging bell-shaped lantern pods",
+          "LC": "bearing open lotus blossoms surrounded by dangling miniature lantern pods"
+        }
+      },
+      "PIG": {
+        "type": "codominant",
+        "default": "BB",
+        "alleles": {
+          "BB": "deep obsidian foliage with glowing bioluminescent cyan veins",
+          "AA": "rich emerald green foliage with warm glowing amber spores",
+          "BA": "midnight-teal foliage marbled with electric cyan and warm amber bioluminescent veins",
+          "Bb": "deep obsidian foliage with glowing bioluminescent cyan veins",
+          "bb": "rich emerald green foliage with warm glowing amber spores"
+        }
+      },
+      "MUT": {
+        "type": "lookup",
+        "default": "none",
+        "options": {
+          "none": "",
+          "cryo": "encrusted in sharp translucent frost crystals",
+          "pyro": "molten magma cracks glowing along the stem",
+          "spore": "surrounded by floating luminous mushroom spore caps",
+          "thorn": "armored in curved metallic obsidian thorns"
+        }
+      }
+    }
+  }
+  

@@ -1,0 +1,94 @@
+{
+  "schema_name": "Arcane Game Asset Containers",
+  "base_subject": "arcane container (crate, box, sack, vase, urn, or pot)",
+  "style_prefix": "photorealistic 3D game asset of a",
+  "style_suffix": "isolated on a solid neutral light-gray background, even studio lighting, no ground, no base, sharp focus, 8k resolution",
+  "negative_prompt": "ground, floor, shadow, blurry, cartoon, anime, deformed, text, watermark, cropped, low quality, messy background",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "GLO",
+      "trigger_genotype": "blue",
+      "masks_loci": [
+        "MAT"
+      ],
+      "forced_prompt": "luminescent blue magical energy coursing through the surface material"
+    }
+  ],
+  "loci": {
+    "SHP": {
+      "type": "mendelian",
+      "default": "Dd",
+      "dominant_allele": "D",
+      "dominant_label": "Boxy",
+      "dominant_prompt": "sharp 90-degree corners and flat faces",
+      "recessive_label": "Rounded",
+      "recessive_prompt": "curved edges and spherical contours"
+    },
+    "MAT": {
+      "type": "codominant",
+      "default": "AB",
+      "alleles": {
+        "AA": "grainy oak wood texture with visible knots",
+        "BB": "brushed steel surface with metallic sheen",
+        "AB": "wood-paneled metal frame with iron rivets"
+      }
+    },
+    "DEC": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "runes": "glowing blue etched magical runes",
+        "filigree": "delicate gold wire filigree patterns",
+        "vines": "overgrown green ivy and thorny vines"
+      }
+    },
+    "AGE": {
+      "type": "mendelian",
+      "default": "Dd",
+      "dominant_allele": "D",
+      "dominant_label": "Pristine",
+      "dominant_prompt": "clean surface with no scratches or chips",
+      "recessive_label": "Weathered",
+      "recessive_prompt": "chipped edges, cracked surface, and mossy stains"
+    },
+    "GLO": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "blue": "pulsing blue magical aura",
+        "gold": "flickering gold ember sparks",
+        "green": "swirling green ethereal mist"
+      }
+    },
+    "STR": {
+      "type": "mendelian",
+      "default": "Dd",
+      "dominant_allele": "D",
+      "dominant_label": "Reinforced",
+      "dominant_prompt": "heavy iron bands and thick support beams",
+      "recessive_label": "Fragile",
+      "recessive_prompt": "thin ceramic walls and delicate porcelain finish"
+    },
+    "HND": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "ring": "heavy iron ring handle",
+        "rope": "thick braided hemp rope handle",
+        "chain": "interlocking rusted iron chain handle"
+      }
+    },
+    "FIN": {
+      "type": "codominant",
+      "default": "AB",
+      "alleles": {
+        "AA": "highly reflective mirror-like finish",
+        "BB": "dull non-reflective flat surface",
+        "AB": "satin finish with localized high-gloss highlights"
+      }
+    }
+  }
+}

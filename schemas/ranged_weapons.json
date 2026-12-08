@@ -1,0 +1,118 @@
+{
+  "schema_name": "Arcane & Clockwork Ranged Weapons",
+  "base_subject": "fantasy ranged weapon artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "floating upright in clean diagonal or vertical presentation, entire weapon from stock or butt-cap to muzzle or upper limb tip completely visible inside frame with clean margins, solid uniform neutral mid-gray background, crisp metallic and wood reflections, even studio lighting, 8k resolution",
+  "negative_prompt": "hands, fingers, holding, archer, shooter, character, pedestal, wall mount, ground, scenery, text, watermark, multiple weapons, cropped, cut off tip, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "RELIC",
+      "trigger_genotype": "rr",
+      "masks_loci": ["MAT", "AMP"],
+      "forced_prompt": "ancient fossilized dragon-spine and tarnished celestial gold relic ranged weapon strung with glowing astral sinew"
+    }
+  ],
+  "loci": {
+    "CHASSIS": {
+      "type": "codominant",
+      "default": "BC",
+      "alleles": {
+        "BB": "tall asymmetrical recurve war-bow with gracefully swept laminated limbs and taut bowstring",
+        "CC": "heavy mechanical siege crossbow with twin horizontal bow-limbs, grooved bolt track, and stirrup",
+        "RR": "long-barreled ornate aether-flintlock rifle with sculpted stock, lockplate, and brass trigger guard",
+        "SS": "tall arcane channeler focus-staff topped with a geometric crystal emitter cage",
+        "GG": "large crescent-bladed throwing chakram-glaive with central ergonomic grip ring",
+        "BC": "compound pulley-lever bow-crossbow hybrid featuring vertical recurve limbs mounted onto a compact grooved stock",
+        "BR": "ballistic bow-rifle hybrid combining a long-barreled aether rifle chassis with forward-mounted recurve bow limbs",
+        "BS": "tall arcane caster-bow staff with curved energy-projector limbs framing a floating crystal core",
+        "BG": "bladed war-bow featuring sharpened crescent glaive-blades forged along the outer recurve limbs",
+        "CR": "heavy repeating magazine-fed clockwork crossbow-rifle with multi-rail barrel and rotary bolt drum",
+        "CS": "arcane rail-crossbow emitter firing concentrated crystal beams between twin tuning-fork limbs",
+        "CG": "compact wrist-mounted repeating crossbow-glaive with forward-swept twin crescent blades",
+        "RS": "long-barreled arcane sniper-staff with an elongated crystal-conduit barrel and sculpted staff butt",
+        "RG": "ornate bayonet-carbine rifle fitted with a heavy curved crescent glaive blade beneath the barrel",
+        "SG": "double-ended arcane staff-glaive crowned with a crescent energy-blade and crystal emitter core"
+      }
+    },
+    "MAT": {
+      "type": "codominant",
+      "default": "WB",
+      "alleles": {
+        "WW": "carved dark ironwood and burl walnut timber with rich natural grain",
+        "BB": "engraved celestial brass and antique bronze with intricate clockwork filigree",
+        "OO": "knapped volcanic black obsidian glass with razor-sharp translucent bevels",
+        "TT": "brushed gunmetal titanium and blackened Damascus steel with precision rivets",
+        "II": "aged dragon-bone ivory inlaid with scrimshaw geometric star-charts",
+        "WB": "dark burl walnut chassis reinforced with ornate engraved celestial brass fittings",
+        "WO": "carved ironwood frame laminated with sharp volcanic obsidian limb-plates",
+        "WT": "sculpted dark walnut stock mated to a blackened Damascus steel barrel and receiver",
+        "WI": "rich dark ironwood inlaid with pale scrimshaw-carved bone-ivory filigree panels",
+        "BO": "volcanic black obsidian chassis framed in intricate golden-brass clockwork filigree",
+        "BT": "blackened gunmetal titanium receiver accented with gleaming royal-brass gears and trim",
+        "BI": "carved bone-ivory stock and limbs bound in riveted antique bronze brackets",
+        "OT": "knapped volcanic obsidian plates bolted onto a heavy blackened-steel tactical frame",
+        "OI": "contrasting jet-black obsidian and pale scrimshaw ivory inlaid along gold seams",
+        "TI": "brushed gunmetal titanium frame inlaid with carved bone-ivory grip and cheek-rest"
+      }
+    },
+    "OPTIC": {
+      "type": "lookup",
+      "default": "brass_lens",
+      "options": {
+        "none": "clean open iron sights without magnifying optics",
+        "brass_lens": "mounted with a multi-lens antique brass telescopic spyglass sight",
+        "crystal_ring": "fitted with a glowing holographic crystal reticle ring sight",
+        "astrolabe_dial": "equipped with a rotating concentric brass astrolabe rangefinder dial"
+      }
+    },
+    "AMP": {
+      "type": "lookup",
+      "default": "cyan_arc",
+      "options": {
+        "none": "clean mechanical kinetic launch mechanism without glowing energy",
+        "cyan_arc": "strung with a humming electric-cyan plasma energy bowstring and arc coils",
+        "amber_solar": "housing a glowing golden-amber sunstone capacitor core feeding the rail",
+        "violet_void": "etched with luminous royal-amethyst arcane runes along the limbs and barrel",
+        "emerald_alch": "fed by a pressurized glass vial of glowing emerald-lime alchemical propellant"
+      }
+    },
+    "FEED": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "rotary_drum": "fitted with an underslung rotating brass clockwork rotary bolt-drum magazine",
+        "quiver_rack": "equipped with a side-mounted mechanical quick-draw quiver rack holding three fletched bolts",
+        "crystal_cell": "slotted with a removable faceted prismatic crystal energy battery cell"
+      }
+    },
+    "GRIP": {
+      "type": "mendelian",
+      "default": "Ll",
+      "dominant_allele": "L",
+      "dominant_label": "Stitched Leather & Wire Wrap",
+      "dominant_prompt": "ergonomic stitched dark-leather grip tightly wrapped with twisted brass wire",
+      "recessive_label": "Fluted Metallic & Bone Grip",
+      "recessive_prompt": "fluted blackened-iron and carved bone grip with finger grooves"
+    },
+    "MUZZLE": {
+      "type": "lookup",
+      "default": "winged_tips",
+      "options": {
+        "winged_tips": "finished with swept metallic wing-tip nocks and flared muzzle brake",
+        "dragon_jaws": "sculpted with twin open draconic jaw-tips framing the launch channel",
+        "tuning_prongs": "tipped with parallel copper-and-steel magnetic accelerator prongs",
+        "crescent_horns": "capped with curved obsidian-and-brass crescent stabilizer horns"
+      }
+    },
+    "WEAR": {
+      "type": "mendelian",
+      "default": "Pp",
+      "dominant_allele": "P",
+      "dominant_label": "Masterwork Armory Finish",
+      "dominant_prompt": "immaculate masterwork armory finish with crisp engravings and polished surfaces",
+      "recessive_label": "Field-Worn Veteran Patina",
+      "recessive_prompt": "field-worn veteran patina with subtle scorch marks, scratches, and tarnished metal"
+    }
+  }
+}

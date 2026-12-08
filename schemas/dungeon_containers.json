@@ -1,0 +1,75 @@
+{
+  "schema_name": "Dungeon Container Assets",
+  "base_subject": "dungeon container (crate, vase, urn, or sack)",
+  "style_prefix": "photorealistic 3D game asset of a",
+  "style_suffix": "isolated on a solid neutral light-gray background, even studio lighting, no ground, sharp focus, 8k resolution",
+  "negative_prompt": "ground, floor, shadow, blurry, deformed, text, watermark, cropped, low quality, human, person",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "WRE",
+      "trigger_genotype": "WW",
+      "masks_loci": [
+        "MAT",
+        "SHP"
+      ],
+      "forced_prompt": "heavily eroded ancient relic with crumbling textures and deep cracks"
+    }
+  ],
+  "loci": {
+    "SHP": {
+      "type": "codominant",
+      "default": "AB",
+      "alleles": {
+        "AA": "square wooden crate with sharp 90-degree corners",
+        "BB": "round ceramic urn with smooth curved edges",
+        "AB": "rectangular vessel with rounded corners and flat sides"
+      }
+    },
+    "MAT": {
+      "type": "mendelian",
+      "default": "Dd",
+      "dominant_allele": "D",
+      "dominant_label": "Stone",
+      "dominant_prompt": "cracked grey granite stone",
+      "recessive_label": "Wood",
+      "recessive_prompt": "weathered oak wood planks"
+    },
+    "ACC": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "opt_one": "heavy iron chains wrapped around the exterior",
+        "opt_two": "glowing blue runes etched into the surface",
+        "opt_three": "tattered burlap sack covering the top"
+      }
+    },
+    "WRE": {
+      "type": "mendelian",
+      "default": "Ww",
+      "dominant_allele": "W",
+      "dominant_label": "Worn",
+      "dominant_prompt": "chipped edges and moss growth",
+      "recessive_label": "Pristine",
+      "recessive_prompt": "polished surface and clean lines"
+    },
+    "MET": {
+      "type": "codominant",
+      "default": "AB",
+      "alleles": {
+        "AA": "polished bronze metal",
+        "BB": "matte terracotta clay",
+        "AB": "oxidized copper-clay hybrid"
+      }
+    },
+    "LID": {
+      "type": "mendelian",
+      "default": "Ll",
+      "dominant_allele": "L",
+      "dominant_label": "Lidded",
+      "dominant_prompt": "heavy stone lid",
+      "recessive_label": "Open",
+      "recessive_prompt": "open top with visible contents"
+    }
+  }
+}

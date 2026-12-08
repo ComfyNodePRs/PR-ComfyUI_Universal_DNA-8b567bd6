@@ -1,0 +1,65 @@
+{
+  "schema_name": "Steampunk Cyber-Insect Biome",
+  "base_subject": "steampunk cyber-insect creature",
+  "style_prefix": "photorealistic dark-fantasy concept art of a",
+  "style_suffix": "dramatic rim lighting, atmospheric depth, intricate mechanical and organic textures, sharp focus, 8k resolution",
+  "negative_prompt": "cartoon, anime, blurry, deformed, extra limbs, text, watermark, cropped, low quality",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "WNG",
+      "trigger_genotype": "dd",
+      "masks_loci": [
+        "CAR"
+      ],
+      "forced_prompt": "shattered and cracked carapace fragments"
+    }
+  ],
+  "loci": {
+    "CAR": {
+      "type": "codominant",
+      "default": "AB",
+      "alleles": {
+        "AA": "polished brass plating with gold filigree",
+        "BB": "matte obsidian shell with hairline fractures",
+        "AB": "etched bronze and iron composite plates"
+      }
+    },
+    "WNG": {
+      "type": "mendelian",
+      "default": "Dd",
+      "dominant_allele": "D",
+      "dominant_label": "Plasma Wing",
+      "dominant_prompt": "glowing neon plasma wings with electric arcs",
+      "recessive_label": "Gossamer Wing",
+      "recessive_prompt": "translucent gossamer wings with iridescent veins"
+    },
+    "STG": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "acid": "alchemical acid stinger dripping with glowing green fluid",
+        "spike": "serrated titanium spike with blood-grooves",
+        "needle": "hollow needle stinger with steam vents"
+      }
+    },
+    "EYE": {
+      "type": "mendelian",
+      "default": "Dd",
+      "dominant_allele": "D",
+      "dominant_label": "Cyber Optic",
+      "dominant_prompt": "glowing cyan optical sensors with digital displays",
+      "recessive_label": "Ruby Compound",
+      "recessive_prompt": "compound multifaceted ruby eyes"
+    },
+    "JNT": {
+      "type": "mendelian",
+      "default": "Dd",
+      "dominant_allele": "D",
+      "dominant_label": "Piston Joint",
+      "dominant_prompt": "exposed copper pistons and rotating gears",
+      "recessive_label": "Chitin Joint",
+      "recessive_prompt": "seamless organic chitinous joints"
+    }
+  }
+}

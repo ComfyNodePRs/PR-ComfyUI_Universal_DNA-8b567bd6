@@ -1,0 +1,119 @@
+{
+  "schema_name": "Real-World Wildlife & Hybrid Fauna",
+  "base_subject": "real-world wild animal quadruped specimen",
+  "style_prefix": "National Geographic wildlife photograph of a",
+  "style_suffix": "natural wilderness habitat, crisp fur and scale detail, natural sunlight, shallow depth of field, 8k resolution",
+  "negative_prompt": "fantasy, glowing, neon, cybernetic, alien, cartoon, anime, CGI, plastic, blurry, deformed limbs, extra legs, two heads, text, watermark, cropped",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "ALB",
+      "trigger_genotype": "aa",
+      "masks_loci": ["COAT", "MARK"],
+      "forced_prompt": "true genetic leucistic snow-white fur and scales with pale pink nose and ice-blue eyes"
+    },
+    {
+      "trigger_locus": "MEL",
+      "trigger_genotype": "mm",
+      "masks_loci": ["COAT", "MARK"],
+      "forced_prompt": "true melanistic jet-black glossy coat with subtle ghost markings visible in direct light"
+    }
+  ],
+  "loci": {
+    "CLADE": {
+      "type": "codominant",
+      "default": "FF",
+      "alleles": {
+        "FF": "muscular African lion big cat with broad feline skull and heavy paws",
+        "CC": "timber wolf canid with elongated muzzle, pointed ears, and bushy tail",
+        "BB": "massive grizzly bear with broad shoulder hump and heavy curved claws",
+        "EE": "large golden eagle raptor with hooked beak, feathered talons, and broad wings",
+        "DD": "graceful red deer stag with slender legs and alert ears",
+        "RR": "heavy-bodied Nile crocodile reptile with armored osteoderm scutes and muscular tail",
+        "FC": "wolf-lion hybrid carnivore with muscular feline shoulders and an elongated lupine muzzle",
+        "FB": "bear-cat hybrid predator with massive ursine bulk, short rounded ears, and heavy feline paws",
+        "FE": "griffin-like eagle-lion animal with muscular feline hindquarters and feathered raptor head and wings",
+        "FD": "feline-cervid hybrid mammal with sleek muscular big-cat body and long slender ungulate legs",
+        "FR": "armored reptilian-feline predator with muscular big-cat stance and thick crocodilian dermal scales",
+        "CB": "bear-dog hybrid mammal with thick ursine build, heavy paws, and a long wolf-like snout",
+        "CE": "winged wolf-eagle hybrid with lupine body and broad feathered raptor wings",
+        "CD": "maned-wolf and stag hybrid with tall slender legs, pointed canid ears, and graceful cervine posture",
+        "CR": "scaled crocodilian-canid quadruped with armored reptile hide and agile wolf-like legs",
+        "BE": "owlbear-like bear-eagle hybrid with massive ursine torso, feathered raptor face, and hooked beak",
+        "BD": "heavy-set bear-elk hybrid with broad muscular shoulders and tall ungulate legs",
+        "BR": "armored bear-crocodile quadruped with heavy ursine limbs and thick ridged reptilian armor plates",
+        "ED": "peryton-like stag-eagle hybrid with slender deer body and broad feathered raptor wings",
+        "ER": "feathered-scale raptor-crocodile with armored crocodilian body and broad eagle wings",
+        "DR": "armored scale-hide stag with slender ungulate legs and plated reptilian skin"
+      }
+    },
+    "BUILD": {
+      "type": "mendelian",
+      "default": "Hh",
+      "dominant_allele": "H",
+      "dominant_label": "Heavy Apex Build",
+      "dominant_prompt": "heavy muscular apex-predator build with thick neck and powerful limbs",
+      "recessive_label": "Lean Agile Build",
+      "recessive_prompt": "lean, lithe, and agile runner build with streamlined proportions"
+    },
+    "COAT": {
+      "type": "codominant",
+      "default": "TT",
+      "alleles": {
+        "TT": "warm tawny-gold fur and hide",
+        "GG": "ash-silver and slate-gray winter pelt",
+        "RR": "rich chestnut-russet reddish-brown coat",
+        "SS": "pale desert-sand and cream coloration",
+        "TG": "warm golden-taupe coat blended with silver-gray guard hairs",
+        "TR": "rich golden-amber and copper-russet fur",
+        "TS": "light sun-bleached sandy-gold pelt",
+        "GR": "grizzled iron-gray and reddish-brown coat",
+        "GS": "pale silver-frost and cream winter coloration",
+        "RS": "warm cinnamon-buff and cream coat"
+      }
+    },
+    "MARK": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "uniform natural coloration without spots or stripes",
+        "tiger_stripes": "bold vertical dark tiger stripes across the flanks and shoulders",
+        "leopard_rosettes": "intricate dark jaguar and leopard rosettes across the body",
+        "dappled_spots": "soft pale fawn dappled spots along the back and sides",
+        "saddle_back": "dark charcoal dorsal saddle marking contrasting with lighter flanks",
+        "brindle": "subtle dark brindle marbling throughout the coat"
+      }
+    },
+    "HEAD": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "lion_mane": "framed by a thick shaggy mane around the neck and shoulders",
+        "royal_antlers": "crowned with tall branching bony stag antlers",
+        "ibex_horns": "bearing long backward-curving ridged ibex horns",
+        "ram_horns": "crowned with heavy coiled bighorn sheep horns",
+        "eagle_crest": "accented with raised golden-brown occipital crest feathers"
+      }
+    },
+    "TAIL": {
+      "type": "lookup",
+      "default": "standard",
+      "options": {
+        "standard": "",
+        "tufted": "with a long slender tail ending in a dark fur tuft",
+        "plumed": "with a thick, heavily furred wolf-like brush tail",
+        "armored": "with a heavy ridged crocodilian tail",
+        "fanned": "with broad barred raptor tail feathers"
+      }
+    },
+    "AGE": {
+      "type": "mendelian",
+      "default": "Aa",
+      "dominant_allele": "A",
+      "dominant_label": "Mature Adult",
+      "dominant_prompt": "full-grown mature adult proportions",
+      "recessive_label": "Juvenile / Cub",
+      "recessive_prompt": "young juvenile proportions with slightly oversized paws and softer coat"
+    }
+  }
+}

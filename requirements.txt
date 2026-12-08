@@ -1,0 +1,1 @@
+# Uses built-in Python libraries and ComfyUI's native PyTorch/CLIP environment

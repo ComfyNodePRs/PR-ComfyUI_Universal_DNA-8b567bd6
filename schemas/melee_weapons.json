@@ -1,0 +1,119 @@
+{
+  "schema_name": "Masterwork & Arcane Melee Weapons",
+  "base_subject": "fantasy melee weapon artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "floating upright in vertical orientation, entire weapon from pommel to blade tip completely visible inside frame with clean margins, solid uniform neutral mid-gray background, crisp metallic reflections, studio lighting, 8k resolution",
+  "negative_prompt": "hands, fingers, holding, character, warrior, pedestal, wall mount, ground, scenery, text, watermark, multiple weapons, cropped, cut off tip, cut off pommel, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "RELIC",
+      "trigger_genotype": "rr",
+      "masks_loci": ["MAT", "INF"],
+      "forced_prompt": "ancient weathered dragon-bone and tarnished celestial gold relic weapon carved with glowing eldritch runes"
+    }
+  ],
+  "loci": {
+    "TYPE": {
+      "type": "codominant",
+      "default": "SA",
+      "alleles": {
+        "SS": "double-edged broad greatsword with a deep central fuller and acute spear-point tip",
+        "AA": "heavy bearded battleaxe with a wide crescent cutting bit and reinforced poll",
+        "HH": "massive flanged warhammer with a heavy polygonal striking head and armor-piercing back spike",
+        "PP": "long-hafted war scythe with a sweeping inward-curved reaper blade",
+        "DD": "wicked serrated kris-dagger with an undulating wave-forged blade",
+        "SA": "heavy cleaver-greatsword hybrid combining a long straight blade with a flared crescent axe-head tip",
+        "SH": "heavy executioner slab-sword with a thick weighted mallet-spine and blunt-tipped cleaver profile",
+        "SP": "long-handled war glaive featuring a sweeping greatsword blade mounted on an elongated polearm shaft",
+        "SD": "flamberge greatsword with a long undulating wave-forged serrated blade",
+        "AH": "double-headed greataxe-maul hybrid with a crescent axe blade on one side and a heavy spiked warhammer head on the opposite side",
+        "AP": "tall polearm halberd combining a broad crescent axe blade, top armor-piercing pike tip, and rear hook",
+        "AD": "jagged serrated crescent cleaver-axe with hooked barb teeth along the cutting edge",
+        "HP": "long-hafted lucerne polehammer topped with a flanged crushing head and elongated spear spike",
+        "HD": "spiked morningstar-mace with serrated flamberge-style vertical blades radiating from a heavy iron core",
+        "PD": "hooked sickle-glaive polearm with a serrated wave-forged crescent blade"
+      }
+    },
+    "MAT": {
+      "type": "codominant",
+      "default": "DO",
+      "alleles": {
+        "DD": "folded pattern-welded dark Damascus steel with intricate rippling grain",
+        "OO": "knapped volcanic obsidian glass with razor-sharp translucent black bevels",
+        "GG": "burnished celestial gold and royal bronze alloy with mirror-polished bevels",
+        "CC": "faceted translucent glacier-crystal mineral blade with sharp geometric planes",
+        "II": "rough-forged blackened iron with hammer-marked fuller and raw metallic patina",
+        "DO": "Damascus steel blade core laminated with razor-sharp volcanic obsidian cutting edges",
+        "DG": "blackened Damascus steel inlaid with intricate flowing celestial gold filigree patterns",
+        "DC": "pattern-welded steel frame encasing a faceted translucent crystal blade core",
+        "DI": "heavy blackened iron blade with a pattern-welded Damascus steel cutting edge",
+        "OG": "volcanic black obsidian blade veined with molten gold kintsugi seams",
+        "OC": "jet-black volcanic obsidian fused with sharp cyan-tinted mineral crystal edges",
+        "OI": "rough-forged blackened iron socket holding a knapped volcanic obsidian blade head",
+        "GC": "ornate celestial gold chassis framing a luminous faceted crystal blade",
+        "GI": "brutal blackened iron war-head reinforced with heavy riveted royal-bronze bands",
+        "CI": "weathered blackened iron frame clamped around a jagged mineral crystal blade"
+      }
+    },
+    "GUARD": {
+      "type": "lookup",
+      "default": "swept_wings",
+      "options": {
+        "swept_wings": "fitted with an ornate swept-wing crossguard curving forward toward the blade",
+        "skull_collar": "mounted with a sculpted gothic horned-skull bolster and heavy iron quillons",
+        "gear_clutch": "built with an intricate clockwork brass gear-mechanism collar and riveted brackets",
+        "dragon_fangs": "guarded by twin curved draconic talon quillons framing the ricasso",
+        "minimal_ring": "fitted with a sleek forged iron ring-guard and clean geometric bolster"
+      }
+    },
+    "GRIP": {
+      "type": "mendelian",
+      "default": "Ww",
+      "dominant_allele": "W",
+      "dominant_label": "Wire-Wrapped Leather Grip",
+      "dominant_prompt": "ribbed dark leather grip tightly bound with twisted metallic wire",
+      "recessive_label": "Segmented Bone & Iron Haft",
+      "recessive_prompt": "segmented carved bone and riveted dark-iron haft"
+    },
+    "POMMEL": {
+      "type": "lookup",
+      "default": "gem_wheel",
+      "options": {
+        "gem_wheel": "balanced by a heavy wheel-pommel set with a faceted glowing gemstone",
+        "spiked_cone": "capped with a sharp armor-piercing conical steel spike pommel",
+        "ring_loop": "finished with a forged heavy iron tether-ring pommel",
+        "fishtail": "counterweighted with a flared gothic fishtail steel pommel"
+      }
+    },
+    "INF": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "clean unenchanted forged metal finish",
+        "magma_veins": "inlaid with glowing orange magma-mineral rune channels along the fuller",
+        "frost_edge": "encrusted along the spine with sharp translucent frost-crystal formations",
+        "void_runes": "engraved with glowing violet-amethyst arcane sigils along the blade",
+        "lightning_coil": "wired with copper-and-brass conductor coils pulsing with bright cyan energy"
+      }
+    },
+    "SCALE": {
+      "type": "mendelian",
+      "default": "Tt",
+      "dominant_allele": "T",
+      "dominant_label": "Two-Handed Heavy Proportions",
+      "dominant_prompt": "massive two-handed heavy executioner proportions with elongated grip",
+      "recessive_label": "Agile One-Handed Proportions",
+      "recessive_prompt": "sleek agile one-handed duelist proportions"
+    },
+    "WEAR": {
+      "type": "lookup",
+      "default": "pristine",
+      "options": {
+        "pristine": "freshly forged masterwork finish with razor-clean bevels",
+        "battle_scarred": "battle-worn blade edge with subtle forge-nicks and weathered patina",
+        "ancient_etched": "deeply acid-etched surface covered in intricate geometric scroll-work"
+      }
+    }
+  }
+}
+

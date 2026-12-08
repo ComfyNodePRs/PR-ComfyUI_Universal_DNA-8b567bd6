@@ -1,0 +1,133 @@
+{
+  "schema_name": "Expanded Bioluminescent Fantasy Flora",
+  "base_subject": "fantasy botanical plant specimen",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "no pot, exposed root base, centered full plant view, clean silhouette, solid neutral light-gray background, soft even studio lighting, high detail",
+  "negative_prompt": "pot, planter, vase, soil, dirt, ground, grass, background scenery, text, watermark, multiple plants, cropped, blurry, harsh shadows",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "EPI",
+      "trigger_genotype": "mm",
+      "masks_loci": ["PIG", "VEIN", "BLM"],
+      "forced_prompt": "pure ghostly albino white coloration, translucent carved alabaster leaves, bark, and petals"
+    }
+  ],
+  "loci": {
+    "ARCH": {
+      "type": "codominant",
+      "default": "VB",
+      "alleles": {
+        "VV": "twisting woody spiral vine growth habit with coiling tendrils",
+        "BB": "tall upright segmented bamboo-like stalk with swollen nodal rings",
+        "CC": "squat bulbous caudex succulent trunk with thick fleshy water-storing lobes",
+        "FF": "tiered fungal shelf-tree structure with fluted gill-lined caps",
+        "VB": "braided dual-stalk vine spiraling tightly around a rigid segmented central cane",
+        "VC": "bulbous gnarled succulent caudex erupting into twisting woody upper vines",
+        "VF": "twisting woody vine trunk crowned with tiered shelf-fungus tiers",
+        "BC": "segmented bamboo stalk swelling at the base into a thick bulbous caudex",
+        "BF": "tall segmented stalk bearing tiered bracket-fungus plates along its nodes",
+        "CF": "thick bulbous caudex trunk topped with layered sculptural mushroom caps"
+      }
+    },
+    "ROOT": {
+      "type": "lookup",
+      "default": "gnarled",
+      "options": {
+        "gnarled": "anchored by a dense tangle of gnarled woody taproots",
+        "stilt": "supported on arched spider-like aerial stilt roots",
+        "bulb": "growing from a thick layered onion-like basal bulb with fine rootlets",
+        "tendril": "clinging with thick braided octopus-like anchor roots"
+      }
+    },
+    "BARK": {
+      "type": "mendelian",
+      "default": "Rr",
+      "dominant_allele": "R",
+      "dominant_label": "Deeply Furrowed Ironwood Bark",
+      "dominant_prompt": "deeply furrowed dragon-scale ironwood bark texture",
+      "recessive_label": "Smooth Waxy Jade Skin",
+      "recessive_prompt": "smooth waxy jade-like botanical skin with subtle vertical striations"
+    },
+    "LEAF": {
+      "type": "codominant",
+      "default": "HF",
+      "alleles": {
+        "HH": "broad velvety heart-shaped leaves with deep ribs",
+        "FF": "sharp serrated fern-like crystalline fronds",
+        "PP": "hollow tubular carnivorous pitcher leaves with flared ribbed rims",
+        "SS": "thick paddle-shaped geometric succulent blades arranged in a rosette",
+        "HF": "broad velvety leaves with sharply serrated crystalline edges",
+        "HP": "broad heart-shaped leaves whose tips curl into miniature hanging pitcher traps",
+        "HS": "thick fleshy heart-shaped succulent leaves with raised ribs",
+        "FP": "serrated crystalline fronds flanking upright tubular pitcher traps",
+        "FS": "spiky geometric succulent blades edged with crystalline serrations",
+        "PS": "clustered rosette of thick fleshy pitcher-tipped succulent blades"
+      }
+    },
+    "BLM": {
+      "type": "codominant",
+      "default": "LC",
+      "alleles": {
+        "LL": "crowned with a large multi-layered cup-shaped lotus blossom",
+        "CC": "topped with hanging bell-shaped lantern pods",
+        "OO": "bearing an exotic orchid-like spiked star-blossom with recurved petals",
+        "SS": "crowned with a dense geodesic cluster of glowing geometric seed-cones",
+        "LC": "bearing open lotus blossoms surrounded by dangling miniature lantern pods",
+        "LO": "crowned with a hybrid lotus-orchid flower with spiked recurved petals",
+        "LS": "open lotus blossom centered around a glowing geometric seed-cone core",
+        "CO": "spiked orchid star-blossoms dangling alongside glowing bell lantern pods",
+        "CS": "hanging bell lantern pods clustered beneath a geometric seed-cone crown",
+        "OS": "exotic spiked star-blossom erupting from a dense geometric seed-cone cluster"
+      }
+    },
+    "PIG": {
+      "type": "codominant",
+      "default": "BA",
+      "alleles": {
+        "BB": "deep obsidian-black foliage",
+        "AA": "rich emerald-jade foliage",
+        "VV": "deep royal-amethyst violet foliage",
+        "CC": "burnished copper-crimson autumn foliage",
+        "BA": "midnight-teal foliage marbled with obsidian and emerald-jade",
+        "BV": "dark indigo-obsidian foliage with deep violet undertones",
+        "BC": "charred obsidian foliage edged in burnished copper-crimson",
+        "AV": "emerald-jade foliage mottled with royal-amethyst patches",
+        "AC": "emerald-jade foliage transitioning to warm copper-crimson tips",
+        "VC": "royal-amethyst foliage streaked with burnished copper-crimson"
+      }
+    },
+    "VEIN": {
+      "type": "lookup",
+      "default": "cyan",
+      "options": {
+        "cyan": "traced with glowing electric-cyan bioluminescent veins",
+        "amber": "traced with warm glowing golden-amber bioluminescent veins",
+        "magenta": "traced with vivid neon-magenta bioluminescent veins",
+        "lime": "traced with bright radioactive-lime bioluminescent veins",
+        "none": "with subtle natural matte leaf venation"
+      }
+    },
+    "FRUIT": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "pearls": "bearing clusters of luminous opalescent berry pearls beneath the leaves",
+        "geodes": "sprouting split crystalline geode seed-pods along the upper nodes",
+        "bells": "hung with translucent veined seed-bladders"
+      }
+    },
+    "MUT": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "cryo": "encrusted in sharp translucent frost crystals",
+        "pyro": "inlaid with glowing orange magma-mineral fissures along the trunk",
+        "spore": "accented with miniature glowing mushroom caps growing along the bark",
+        "thorn": "armored in curved metallic obsidian thorns",
+        "moss": "draped in sculpted velvety emerald moss cushions"
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+    "schema_name": "Arcane Bloodline Hybrids",
+    "base_subject": "fantasy humanoid character, full body portrait",
+    "style_prefix": "photorealistic dark fantasy concept art of a",
+    "style_suffix": "dramatic rim lighting, intricate skin and fabric textures, sharp focus, atmospheric dark environment, 8k resolution",
+    "negative_prompt": "cartoon, anime, 2D illustration, blurry, deformed hands, extra fingers, extra limbs, text, watermark, cropped, low quality",
+    "epistasis_rules": [
+      {
+        "trigger_locus": "VOID",
+        "trigger_genotype": "zz",
+        "masks_loci": ["SKN", "WNG", "ATR"],
+        "forced_prompt": "ethereal shadow-wraith form composed of swirling black smoke, drifting ash, and dying embers"
+      }
+    ],
+    "loci": {
+      "WNG": {
+        "type": "codominant",
+        "default": "BF",
+        "alleles": {
+          "BB": "large leathery obsidian bat wings with sharp clawed wing-joints",
+          "FF": "delicate translucent dragonfly fairy wings glowing like molten orange embers",
+          "BF": "skeletal obsidian bat-wing frames spanned by translucent glowing magma-veined gossamer membranes"
+        }
+      },
+      "SKN": {
+        "type": "codominant",
+        "default": "VP",
+        "alleles": {
+          "VV": "porcelain-pale vampire skin surrounded by drifting black shadow mist",
+          "PP": "warm sun-bronzed fae skin radiating tiny golden fire sparks",
+          "VP": "ashen alabaster skin traced with glowing ember cracks and rising wisps of smoke"
+        }
+      },
+      "FNG": {
+        "type": "mendelian",
+        "default": "Vv",
+        "dominant_allele": "V",
+        "dominant_label": "Vampire Fangs & Crimson Eyes",
+        "dominant_prompt": "sharp elongated vampire fangs and glowing crimson irises",
+        "recessive_label": "Solar Fae Eyes",
+        "recessive_prompt": "luminous golden pupils flickering with inner solar flame"
+      },
+      "ATR": {
+        "type": "codominant",
+        "default": "gothic_ember",
+        "options": {
+          "gothic_ember": "wearing ornate Victorian dark velvet and blackened iron filigree armor with smoldering ruby inlays",
+          "ash_cloak": "draped in tattered charred silk robes woven with glowing gold thread",
+          "obsidian_plate": "clad in sleek hammered obsidian plate armor with glowing magma seams",
+          "none": "wearing minimalist dark fantasy leather attire"
+        }
+      },
+      "MUT": {
+        "type": "lookup",
+        "default": "solar_eclipse",
+        "options": {
+          "none": "",
+          "solar_eclipse": "crowned with a floating halo of black eclipse fire",
+          "blood_horns": "curved obsidian horns glowing bright red at the tips",
+          "ember_wings": "leaving a trail of floating fireflies and burning cinders"
+        }
+      }
+    }
+  }
+  

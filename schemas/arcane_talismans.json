@@ -1,0 +1,111 @@
+{
+  "schema_name": "Sacred & Arcane Talismans",
+  "base_subject": "ornate fantasy talisman amulet artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "front-facing symmetrical view, entire talisman from top suspension bail to bottom pendant tip completely visible inside frame with clean margins, solid uniform neutral mid-gray background, crisp metallic and gemstone reflections, even studio lighting, 8k resolution",
+  "negative_prompt": "hands, fingers, neck, chest, wearing, character, table, altar, fabric, cloth background, scenery, text, watermark, multiple amulets, cropped, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "CURSE",
+      "trigger_genotype": "cc",
+      "masks_loci": ["MAT", "GEM"],
+      "forced_prompt": "corroded blackened meteoric-iron talisman wrapped in thorny wire and weeping crimson resin from deep fractures"
+    }
+  ],
+  "loci": {
+    "FORM": {
+      "type": "codominant",
+      "default": "SA",
+      "alleles": {
+        "SS": "radiant circular sunburst medallion framed by spiked solar rays and layered concentric bezels",
+        "PP": "pierced geometric pentacle-star seal talisman with interlocking gothic tracery",
+        "BB": "sculpted winged scarab-beetle brooch amulet with articulated metallic carapace plates",
+        "AA": "miniature armillary astrolabe pendant built from nested rotating celestial rings",
+        "RR": "rough-hewn monolithic runic tablet-charm with beveled edges and drilled suspension bore",
+        "SA": "solar-astrolabe medallion combining spiked outer sunburst rays with nested rotating celestial rings",
+        "SP": "starburst pentacle seal talisman surrounded by a corona of sharp golden solar rays",
+        "SB": "winged solar-scarab amulet cradling a radiant sunburst disc between raised metallic wings",
+        "SR": "carved runic stone medallion framed inside a spiked metallic sunburst bezel",
+        "PA": "gyroscopic pentacle-astrolabe pendant with a pierced star-seal suspended inside rotating rings",
+        "PB": "gothic scarab-pentacle brooch featuring a sculpted metal beetle mounted over a pierced geometric star",
+        "PR": "carved runic tablet inlaid with a flush pierced metallic pentacle-star lattice",
+        "AB": "clockwork scarab-astrolabe pendant whose open wing-cases reveal nested rotating celestial rings",
+        "AR": "weathered runic monolith charm encircled by a delicate rotating brass armillary ring",
+        "BR": "sculpted metallic scarab beetle clasping a carved runic stone tablet beneath its legs"
+      }
+    },
+    "MAT": {
+      "type": "codominant",
+      "default": "GO",
+      "alleles": {
+        "GG": "burnished 24-karat celestial gold with intricate hand-chased filigree",
+        "SS": "tarnished antique sterling silver with oxidized recessed engravings",
+        "OO": "polished jet-black volcanic obsidian glass with razor-clean beveled facets",
+        "JJ": "translucent deep imperial emerald-jade stone with natural mineral veining",
+        "II": "aged scrimshaw-carved dragon-bone ivory with warm antique patina",
+        "GO": "polished black volcanic obsidian talisman framed in ornate celestial gold filigree",
+        "GS": "two-tone celestial gold and oxidized sterling silver interlaced filigree",
+        "GJ": "carved imperial emerald-jade medallion encased in delicate celestial gold bezel-work",
+        "GI": "aged scrimshaw dragon-bone ivory inlaid with gleaming celestial gold wire",
+        "SO": "jet-black volcanic obsidian framed in tarnished antique sterling silver scrollwork",
+        "SJ": "deep imperial jade stone mounted inside an oxidized sterling silver filigree setting",
+        "SI": "pale carved bone-ivory talisman bound in riveted antique sterling silver straps",
+        "OJ": "contrasting black obsidian and emerald-jade panels fused along gold kintsugi seams",
+        "OI": "yin-yang-like split of polished black obsidian and scrimshaw-carved bone ivory",
+        "JI": "sculpted imperial jade and pale bone-ivory talisman with fine engraved borders"
+      }
+    },
+    "GEM": {
+      "type": "lookup",
+      "default": "ruby_cabochon",
+      "options": {
+        "none": "pure sculpted metal and stone centerpiece without inset gemstones",
+        "ruby_cabochon": "set at the center with a deep glowing pigeon-blood ruby cabochon",
+        "sapphire_prism": "housing a faceted octahedral electric-cyan sapphire crystal heart",
+        "amber_eye": "set with a luminous golden-amber cat's-eye mineral cabochon",
+        "amethyst_cluster": "centered around a raw violet-amethyst druzy crystal geode pocket",
+        "opal_moonstone": "inlaid with an iridescent rainbow-flash moonstone cabochon"
+      }
+    },
+    "GLYPH": {
+      "type": "mendelian",
+      "default": "Rr",
+      "dominant_allele": "R",
+      "dominant_label": "Luminous Arcane Sigils",
+      "dominant_prompt": "engraved with glowing arcane runes, alchemical planetary symbols, and sacred geometry lines",
+      "recessive_label": "Ancient Chiseled Relief",
+      "recessive_prompt": "carved with weathered low-relief knotwork and ancient geometric engravings without glowing light"
+    },
+    "BORDER": {
+      "type": "lookup",
+      "default": "ouroboros",
+      "options": {
+        "clean": "clean beveled outer rim with delicate beaded milgrain trim",
+        "ouroboros": "encircled by a sculpted ouroboros serpent biting its own tail",
+        "thorns": "rimmed with sharp outward-pointing metallic thorn-spurs",
+        "filigree_halo": "surrounded by an airy lacework halo of pierced metallic scrollwork",
+        "wings": "flanked on either side by sweeping sculpted feathered-metal guardian wings"
+      }
+    },
+    "DROP": {
+      "type": "lookup",
+      "default": "teardrop_gem",
+      "options": {
+        "none": "",
+        "teardrop_gem": "suspended below with a dangling faceted teardrop gemstone drop",
+        "triple_tassel": "finished at the bottom with three miniature articulated metallic charm-daggers",
+        "crescent_moon": "hung below with an inverted sculpted metallic crescent-moon finial",
+        "key_fob": "dangling a miniature ornate clockwork skeleton-key charm from the bottom loop"
+      }
+    },
+    "BAIL": {
+      "type": "mendelian",
+      "default": "Cc",
+      "dominant_allele": "C",
+      "dominant_label": "Ornate Chain & Bail",
+      "dominant_prompt": "topped with a sculpted dragon-head bail and short heavy-linked metallic chain",
+      "recessive_label": "Braided Cord & Ring",
+      "recessive_prompt": "topped with a simple forged jump-ring and short braided dark leather cord"
+    }
+  }
+}

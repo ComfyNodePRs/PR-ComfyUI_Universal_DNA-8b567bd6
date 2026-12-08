@@ -1,0 +1,109 @@
+{
+  "schema_name": "Sacred & Eldritch Arcane Relics",
+  "base_subject": "ancient fantasy relic artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "centered full artifact view completely visible inside frame with clean margins, solid uniform neutral mid-gray background, crisp metallic and mineral reflections, even studio lighting, 8k resolution",
+  "negative_prompt": "hands, character, pedestal, table, altar, ground, background scenery, text, watermark, multiple objects, cropped, cut off, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "CURSE",
+      "trigger_genotype": "cc",
+      "masks_loci": ["MAT", "CORE"],
+      "forced_prompt": "petrified weeping basalt-stone relic bound in rusted iron chains and pulsing with blood-crimson cracks"
+    }
+  ],
+  "loci": {
+    "FORM": {
+      "type": "codominant",
+      "default": "GO",
+      "alleles": {
+        "GG": "heavy metal-clasped ancient arcane grimoire tome with thick embossed covers and spine",
+        "OO": "armillary astral-sphere astrolabe built from concentric engraved rotating rings around a central core",
+        "LL": "ornate gothic hexagonal sanctuary censer-lantern with pierced filigree lattice panels",
+        "CC": "regal spiked royal diadem crown artifact with layered metallic arches and crest",
+        "TT": "carved pyramidal runic obelisk totem standing on four sculpted claw feet",
+        "GO": "mechanical codex-astrolabe hybrid tome featuring a recessed spinning armillary ring dial embedded in its front cover",
+        "GL": "chained reliquary-tome lantern with heavy metal book-covers opening into a glowing filigree cage",
+        "GC": "crowned sovereign grimoire tome topped with a spiked metallic diadem crest along its upper clasp",
+        "GT": "monolithic stone-and-metal tablet-tome standing upright like a carved runic stele",
+        "OL": "gyroscopic celestial lantern suspended inside concentric rotating astrolabe rings",
+        "OC": "astral crown-orrery diadem surmounted by delicate interlocking celestial rings",
+        "OT": "standing runic obelisk totem crowned with a rotating concentric armillary sphere",
+        "LC": "crowned reliquary censer-vessel topped with a regal spiked diadem finial",
+        "LT": "four-footed pyramidal monolith lantern with pierced filigree windows along its tapered sides",
+        "CT": "stepped pyramidal shrine-totem crowned with an ornate spiked sovereign diadem"
+      }
+    },
+    "MAT": {
+      "type": "codominant",
+      "default": "BO",
+      "alleles": {
+        "BB": "engraved tarnished celestial bronze and antique brass with intricate geometric scrollwork",
+        "OO": "carved jet-black volcanic obsidian glass with razor-clean beveled edges",
+        "II": "aged dragon-bone ivory inlaid with scrimshaw arcane diagrams",
+        "SS": "forged blackened meteoric iron with heavy riveted bands",
+        "JJ": "polished deep imperial jade stone with natural mineral marbling",
+        "BO": "volcanic black obsidian chassis framed in ornate engraved celestial bronze filigree",
+        "BI": "carved dragon-bone ivory relic bound in riveted antique brass clasps and hinges",
+        "BS": "heavy blackened meteoric iron frame inlaid with gleaming golden-bronze geometric trim",
+        "BJ": "polished imperial jade body encased in intricate antique brass filigree cagework",
+        "OI": "contrasting black volcanic obsidian and pale scrimshaw-carved ivory panels",
+        "OS": "brutal blackened meteoric iron framing knapped volcanic obsidian plates",
+        "OJ": "deep black obsidian and dark emerald imperial jade fused along gold kintsugi seams",
+        "IS": "carved bone-ivory relic reinforced with heavy spiked blackened-iron brackets",
+        "IJ": "sculpted imperial jade and pale ivory relic with delicate inlaid scrollwork",
+        "SJ": "forged meteoric iron casing cradling a carved imperial jade core housing"
+      }
+    },
+    "CORE": {
+      "type": "lookup",
+      "default": "sapphire_prism",
+      "options": {
+        "sapphire_prism": "housing an octahedral glowing electric-cyan sapphire crystal core",
+        "amber_sunstone": "containing a faceted golden-amber sunstone heart radiating warm inner light",
+        "amethyst_geode": "centered around a jagged violet-amethyst crystal cluster core",
+        "emerald_eye": "set with a carved cabochon emerald-jade ocular lens core",
+        "clockwork_heart": "powered by an intricate exposed clockwork brass escapement and ruby jewel bearing"
+      }
+    },
+    "SIGIL": {
+      "type": "mendelian",
+      "default": "Rr",
+      "dominant_allele": "R",
+      "dominant_label": "Luminous Inscribed Runes",
+      "dominant_prompt": "deeply engraved glowing arcane runes and geometric star-maps etched across the surfaces",
+      "recessive_label": "Weathered Ancient Relief",
+      "recessive_prompt": "weathered low-relief mythological carvings and ancient patina without glowing runes"
+    },
+    "TRIM": {
+      "type": "lookup",
+      "default": "filigree",
+      "options": {
+        "filigree": "accented with delicate pierced metal filigree corners and ornamental scrollwork",
+        "serpent_coil": "entwined by sculpted metallic serpent reliefs wrapping around the frame",
+        "sunburst_rays": "framed by radiating spiked metallic sunburst rays",
+        "chain_bound": "wrapped in heavy forged metallic seal-chains and padlock clasps",
+        "crystal_spurs": "sprouting clusters of sharp translucent mineral crystal spurs from its edges"
+      }
+    },
+    "SEAL": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "wax_crest": "stamped with a heavy crimson metallic ward-seal medallion",
+        "keyhole_lock": "fitted with an ornate central clockwork keyhole mechanism",
+        "tri_gem": "set with three triangularly arranged bezel-mounted gemstones"
+      }
+    },
+    "AGE": {
+      "type": "mendelian",
+      "default": "Aa",
+      "dominant_allele": "A",
+      "dominant_label": "Ancient Relic Patina",
+      "dominant_prompt": "centuries-old ancient artifact patina with subtle surface wear and micro-scratches",
+      "recessive_label": "Pristine Royal Treasury",
+      "recessive_prompt": "immaculate royal treasury preservation with mirror-bright metal and crisp edges"
+    }
+  }
+}

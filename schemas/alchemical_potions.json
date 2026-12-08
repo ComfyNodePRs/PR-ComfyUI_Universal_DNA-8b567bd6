@@ -1,0 +1,131 @@
+{
+  "schema_name": "Alchemical & Arcane Potion Bottles",
+  "base_subject": "ornate fantasy potion bottle artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "standing upright in centered full view from base to stopper completely visible inside frame with clean margins, solid uniform neutral mid-gray background, crisp glass and metallic reflections, even studio lighting, 8k resolution",
+  "negative_prompt": "hands, fingers, holding, character, alchemist, table, shelf, wooden surface, background scenery, text, label text, watermark, multiple bottles, cropped, cut off stopper, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "VOID",
+      "trigger_genotype": "vv",
+      "masks_loci": ["LIQ", "GLASS"],
+      "forced_prompt": "petrified black obsidian flask sealed in rusted chains and glowing with internal blood-crimson magma cracks"
+    }
+  ],
+  "loci": {
+    "SHAPE": {
+      "type": "codominant",
+      "default": "SF",
+      "alleles": {
+        "SS": "round bulbous spherical alchemist flask with a tall slender neck and wide flared lip",
+        "FF": "octagonal faceted diamond-cut crystal perfume vial with sharp geometric bevels",
+        "AA": "tall graceful two-handled apothecary amphora bottle with a tapered foot",
+        "HH": "curved horn-shaped dragon-claw phial mounted upright on a sculpted metallic cradle",
+        "DD": "heavy squat cylindrical clockwork decanter with thick pressure-gauge ribs",
+        "SF": "bulbous spherical flask carved with deep octagonal diamond-cut crystal facets",
+        "SA": "round-bellied apothecary amphora-flask with twin curved side handles and slender neck",
+        "SH": "spherical alchemist globe flask cradled inside curved dragon-horn metallic struts",
+        "SD": "thick-walled spherical pressure-flask reinforced with heavy brass clockwork bands",
+        "FA": "tall faceted diamond-cut crystal amphora with geometric bevels and twin handles",
+        "FH": "faceted geometric crystal horn-phial resting in a sculpted metallic stand",
+        "FD": "heavy octagonal crystal decanter fitted with riveted brass pressure-ring collars",
+        "AH": "curved twin-handled horn-amphora vessel tapering into a clawed metal base",
+        "AD": "tall cylindrical clockwork apothecary decanter with twin brass side handles",
+        "HD": "armored curved horn-decanter encased in heavy riveted clockwork brass rings"
+      }
+    },
+    "GLASS": {
+      "type": "codominant",
+      "default": "CB",
+      "alleles": {
+        "CC": "crystal-clear thick blown glass with subtle optical refraction",
+        "BB": "rich cobalt-sapphire tinted cathedral glass with deep jewel tones",
+        "AA": "warm honey-amber apothecary glass with antique blown bubbles",
+        "EE": "deep emerald-viridian forest glass with luminous mineral depth",
+        "MM": "iridescent pearlescent moonstone glass with rainbow opalescent sheen",
+        "CB": "clear blown glass gradient-blending into deep cobalt-sapphire at the base",
+        "CA": "crystal-clear glass swirled with warm honey-amber marbled streaks",
+        "CE": "clear glass transitioning into deep emerald-viridian glass shoulders",
+        "CM": "crystal-clear glass coated in a shimmering iridescent moonstone sheen",
+        "BA": "two-tone cobalt-sapphire and warm honey-amber stained apothecary glass",
+        "BE": "deep peacock-teal glass blending cobalt-sapphire and emerald-viridian hues",
+        "BM": "iridescent cobalt-sapphire glass shimmering with opalescent moonstone highlights",
+        "AE": "warm amber and deep emerald marbled stained-glass vessel",
+        "AM": "honey-amber glass fused with a luminous pearlescent moonstone luster",
+        "EM": "emerald-viridian glass coated in a rainbow opalescent moonstone glaze"
+      }
+    },
+    "LIQ": {
+      "type": "codominant",
+      "default": "RC",
+      "alleles": {
+        "RR": "filled with glowing crimson-ruby dragonblood elixir with tiny suspended bubbles",
+        "CC": "filled with luminous electric-cyan mana essence glowing with inner light",
+        "GG": "filled with shimmering liquid gold-amber sun-nectar swirling with metallic flecks",
+        "VV": "filled with deep royal-amethyst void-tonic pulsing with arcane luminescence",
+        "LL": "filled with bright bioluminescent emerald-lime venom elixir",
+        "RC": "filled with unmixed swirling crimson-ruby and electric-cyan dual-phase magical liquids",
+        "RG": "filled with crimson-ruby elixir marbled with ribbons of liquid gold",
+        "RV": "filled with deep magenta-crimson and royal-amethyst swirling potion layers",
+        "RL": "filled with contrasting crimson-ruby and bright lime-green layered alchemical fluids",
+        "CG": "filled with luminous electric-cyan essence suspended with shimmering golden flecks",
+        "CV": "filled with swirling electric-cyan and royal-amethyst nebula-like potion fluid",
+        "CL": "filled with bright cyan-turquoise and luminous lime-green glowing tonic",
+        "GV": "filled with royal-amethyst potion fluid veined with swirling liquid gold",
+        "GL": "filled with luminous chartreuse-gold and emerald-lime shimmering elixir",
+        "VL": "filled with striking royal-amethyst and neon-lime stratified alchemical liquids"
+      }
+    },
+    "STOPPER": {
+      "type": "lookup",
+      "default": "crystal_spire",
+      "options": {
+        "crystal_spire": "sealed with a tall faceted diamond-point crystal stopper",
+        "cork_wax": "stoppered with a heavy natural cork plug dripping with stamped crimson sealing wax",
+        "crown_cap": "capped with an ornate spiked metallic crown-finial stopper",
+        "skull_plug": "sealed with a sculpted miniature metallic horned-skull stopper",
+        "gear_valve": "topped with an intricate brass clockwork pressure-valve and wheel stopper"
+      }
+    },
+    "CAGE": {
+      "type": "lookup",
+      "default": "brass_filigree",
+      "options": {
+        "none": "clean unencumbered glass silhouette without metal cagework",
+        "brass_filigree": "encased in an intricate pierced antique-brass filigree lattice cage",
+        "silver_vines": "wrapped in sculpted sterling-silver thorny vine scrollwork",
+        "iron_straps": "bound in heavy riveted blackened-iron harness straps and buckles",
+        "dragon_claws": "clutched from below by sculpted metallic dragon-talon claws"
+      }
+    },
+    "CHARM": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "wax_medallion": "hung from the neck with a braided cord and stamped crimson wax medallion",
+        "key_tag": "dangling a miniature ornate antique brass skeleton-key charm from the neck",
+        "gem_pendant": "accented at the collar with a bezel-set glowing gemstone pendant",
+        "runic_seal": "wrapped around the neck with an engraved metallic runic collar ring"
+      }
+    },
+    "RUNES": {
+      "type": "mendelian",
+      "default": "Rr",
+      "dominant_allele": "R",
+      "dominant_label": "Glowing Etched Alchemical Glyphs",
+      "dominant_prompt": "etched across the glass with luminous glowing alchemical symbols and geometric measurement ticks",
+      "recessive_label": "Smooth Embossed Glass",
+      "recessive_prompt": "smooth glass surface with subtle raised molded alchemical crest"
+    },
+    "STATE": {
+      "type": "mendelian",
+      "default": "Pp",
+      "dominant_allele": "P",
+      "dominant_label": "Pristine Apothecary Treasury",
+      "dominant_prompt": "immaculate polished crystal clarity and bright metallic luster",
+      "recessive_label": "Ancient Dust-Caked Relic",
+      "recessive_prompt": "weathered ancient apothecary patina with tarnished metal and frosted surface wear"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_name": "Modular Dungeon & Temple Props",
+  "base_subject": "fantasy dungeon architectural prop artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "standing upright on a clean sculpted plinth base, entire prop completely visible inside frame from bottom base to top finial with clean margins, solid uniform neutral mid-gray background, crisp stone and metallic textures, even studio lighting, 8k resolution",
+  "negative_prompt": "floor tiles, room, walls, sky, grass, trees, character, hands, text, watermark, multiple props, cropped, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "RUIN",
+      "trigger_genotype": "rr",
+      "masks_loci": ["MAT", "CORE"],
+      "forced_prompt": "ancient overgrown mossy basalt temple ruin prop cracked with glowing emerald ley-line fissures"
+    }
+  ],
+  "loci": {
+    "PROP": {
+      "type": "codominant",
+      "default": "BW",
+      "alleles": {
+        "BB": "heavy tripod ritual brazier bowl supported by sculpted claw legs and ringed handles",
+        "WW": "tall tapered runic waystone monolith pillar engraved with geometric star-maps",
+        "PP": "free-standing gothic-elven stone archway portal frame with keystone crest",
+        "AA": "ornate alchemical lectern-pedestal topped with brass astrolabe rings and crystal condenser",
+        "LL": "tall wrought-iron and bronze dungeon lantern post with cantilevered hanging filigree lantern",
+        "BW": "runic monolith pillar crowned with a heavy sculpted ritual brazier basin on top",
+        "BP": "ceremonial archway portal flanked by twin integrated ritual brazier bowls on its pillars",
+        "BA": "alchemical crucible pedestal featuring a heavy bronze brazier bowl beneath brass distillation rings",
+        "BL": "tall tripod iron-and-bronze lantern stand suspending a pierced filigree brazier-cage",
+        "WP": "monolithic runic waystone archway formed from two angled engraved obelisk pillars",
+        "WA": "carved runic waystone lectern supporting an exposed rotating brass astrolabe dial",
+        "WL": "engraved stone waystone pillar fitted with a cantilevered wrought-iron lantern bracket",
+        "PA": "miniature tabletop astral-portal shrine combining an arched frame with clockwork astrolabe rings",
+        "PL": "arched gothic gateway lantern-frame suspending a glowing filigree censer from its keystone",
+        "AL": "tall alchemical street-post topped with a brass armillary sphere and hanging glass lantern"
+      }
+    },
+    "MAT": {
+      "type": "codominant",
+      "default": "SB",
+      "alleles": {
+        "SS": "weathered dark basalt and carved slate dungeon stone with chiseled bevels",
+        "BB": "engraved antique celestial bronze and blackened wrought iron with heavy rivets",
+        "MM": "carved pale temple marble inlaid with tarnished gold geometric borders",
+        "OO": "polished jet-black volcanic obsidian monolith stone with razor-sharp facets",
+        "JJ": "sculpted deep imperial emerald-jade stone with natural mineral marbling",
+        "SB": "carved dark basalt stone reinforced with heavy riveted antique bronze straps and brackets",
+        "SM": "contrasting dark slate dungeon stone and pale carved temple marble tiers",
+        "SO": "weathered basalt plinth framing sleek jet-black volcanic obsidian monolith panels",
+        "SJ": "dark chiseled dungeon stone inlaid with polished imperial emerald-jade tablets",
+        "BM": "pale carved temple marble fitted with ornate engraved celestial bronze metalwork",
+        "BO": "jet-black volcanic obsidian structure bound in intricate golden-brass filigree",
+        "BJ": "sculpted imperial emerald-jade prop framed in tarnished celestial bronze brackets",
+        "MO": "high-contrast white temple marble and black volcanic obsidian with gold kintsugi seams",
+        "MJ": "pale temple marble inlaid with rich emerald-jade panels and gilded trim",
+        "OJ": "jet-black obsidian and deep imperial jade fused into an ancient arcane monolith"
+      }
+    },
+    "CORE": {
+      "type": "lookup",
+      "default": "cyan_crystal",
+      "options": {
+        "none": "pure sculpted stone and metalwork without glowing energy crystals",
+        "cyan_crystal": "housing a large faceted glowing electric-cyan ley-line crystal cluster",
+        "amber_sunstone": "crowned with a luminous golden-amber sunstone orb emitting warm light",
+        "violet_rift": "centered around a floating geometric royal-amethyst arcane prism",
+        "emerald_orb": "set with a carved luminous viridian-emerald mineral sphere"
+      }
+    },
+    "MOTIF": {
+      "type": "lookup",
+      "default": "dragons",
+      "options": {
+        "geometric": "carved with intricate interlocking sacred-geometry knotwork and astrological ticks",
+        "dragons": "accented with sculpted roaring dragon-head gargoyle reliefs and clawed feet",
+        "serpents": "entwined by coiled metallic and carved stone serpent reliefs",
+        "clockwork": "fitted with exposed interlocking brass clockwork gears and pressure gauges"
+      }
+    },
+    "RUNES": {
+      "type": "mendelian",
+      "default": "Rr",
+      "dominant_allele": "R",
+      "dominant_label": "Luminous Carved Runes",
+      "dominant_prompt": "etched with deeply carved glowing arcane runes along the pillars and base",
+      "recessive_label": "Weathered Chiseled Glyphs",
+      "recessive_prompt": "carved with ancient weathered low-relief glyphs without glowing light"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema_name": "Arcane & Sovereign Armor & Shields",
+  "base_subject": "fantasy armor or shield artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "floating upright in clean front-three-quarter studio view, entire armor piece or shield completely visible inside frame with clean margins, solid uniform neutral mid-gray background, crisp metallic and leather reflections, even studio lighting, 8k resolution",
+  "negative_prompt": "mannequin, human body, face, skin, hands, wearing, character, stand, rack, ground, background scenery, text, watermark, multiple items, cropped, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "RELIC",
+      "trigger_genotype": "rr",
+      "masks_loci": ["MAT", "WARD"],
+      "forced_prompt": "ancient weathered dragon-bone and tarnished celestial gold relic armor piece carved with glowing eldritch runes"
+    }
+  ],
+  "loci": {
+    "PIECE": {
+      "type": "codominant",
+      "default": "CS",
+      "alleles": {
+        "CC": "sculpted anatomical plate-armor cuirass chestplate with layered abdominal lames and flanged waist",
+        "SS": "tall reinforced medieval heater-kite shield with a raised central umbo boss and riveted rim",
+        "HH": "visored gothic knight greathelm with pointed snout-visor, breathing slits, and articulated gorget",
+        "PP": "asymmetrical heavy layered shoulder pauldron armor piece with sweeping sword-breaker haute-piece",
+        "BB": "ornate circular parrying buckler shield with concentric embossed rings and central spike",
+        "CS": "broad shield-wall tower-cuirass breastplate reinforced with a heavy raised heater-shield chest boss",
+        "CH": "high-collared gothic cuirass chestplate integrated with a fixed sculpted knightly gorget-helm",
+        "CP": "plate-armor breastplate fitted with oversized swept-wing layered shoulder pauldrons",
+        "CB": "reinforced cavalry cuirass featuring a circular embossed buckler-medallion over the sternum",
+        "SH": "sculpted knightly visage tower-shield embossed with a fierce horned greathelm faceplate",
+        "SP": "bladed tower-shield flanked by layered overlapping pauldron-wing armor plates",
+        "SB": "heavy kite-shield centered around a raised concentric circular buckler-boss",
+        "HP": "horned gothic greathelm flanked by wide sweeping layered shoulder-guard mantles",
+        "HB": "spiked gladiator helm paired with an integrated circular arm-guard buckler crest",
+        "PB": "layered dragon-wing shoulder pauldron mounted with a circular embossed buckler-roundel"
+      }
+    },
+    "MAT": {
+      "type": "codominant",
+      "default": "DO",
+      "alleles": {
+        "DD": "overlapping sculpted crimson-and-charcoal dragonscale plates with natural keratin ridges",
+        "MM": "mirror-bright silvery mithril-titanium plate armor with delicate elven fluting",
+        "BB": "engraved celestial brass and antique bronze clockwork armor plating with precision rivets",
+        "OO": "knapped jet-black volcanic obsidian and blackened Damascus steel plates",
+        "II": "carved fossilized dragon-bone ivory plates bound with heavy dark leather straps",
+        "DO": "blackened Damascus steel plate chassis layered with overlapping volcanic obsidian dragonscales",
+        "DM": "silvery mithril-titanium frame inlaid with sculpted crimson-and-obsidian dragonscale panels",
+        "DB": "ornate celestial brass filigree framing overlapping dark dragonscale armor plates",
+        "DI": "carved dragon-bone ivory armor reinforced with dark overlapping dragonscale lames",
+        "MO": "contrasting bright silvery mithril trim edging jet-black volcanic obsidian plate armor",
+        "MB": "two-tone silvery mithril and burnished celestial gold-brass royal ceremonial plate",
+        "MI": "bright mithril-silver armor inlaid with scrimshaw-carved bone-ivory relief panels",
+        "BO": "jet-black volcanic obsidian armor framed in intricate golden-brass clockwork filigree",
+        "BI": "scrimshaw-carved bone-ivory plates riveted into an antique celestial bronze frame",
+        "OI": "alternating blackened Damascus steel and pale carved bone-ivory articulated lames"
+      }
+    },
+    "CREST": {
+      "type": "lookup",
+      "default": "dragon_emblem",
+      "options": {
+        "none": "clean fluted armor surface without heraldic relief emblems",
+        "dragon_emblem": "embossed with a high-relief roaring winged dragon heraldic crest",
+        "sunburst": "centered around a spiked radiant celestial sunburst medallion",
+        "horned_skull": "mounted with a sculpted gothic horned-skull relief boss",
+        "griffin_wings": "flanked by sweeping sculpted griffin-wing relief engravings"
+      }
+    },
+    "TRIM": {
+      "type": "mendelian",
+      "default": "Gg",
+      "dominant_allele": "G",
+      "dominant_label": "Gilded Filigree & Rivets",
+      "dominant_prompt": "bordered with raised gilded filigree trim and precision-spaced brass rivets",
+      "recessive_label": "Beveled Raw Forged Edge",
+      "recessive_prompt": "finished with thick beveled forged-steel edges and darkened recessed grooves"
+    },
+    "WARD": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "clean unenchanted masterwork armor finish",
+        "cyan_runes": "etched with glowing electric-cyan protective ward runes along the borders",
+        "amber_core": "set with a luminous faceted golden-amber sunstone power gem",
+        "violet_sigil": "inlaid with glowing royal-amethyst arcane sigil lines",
+        "frost_crystals": "encrusted along the upper ridges with sharp translucent frost-crystal spurs"
+      }
+    },
+    "WEAR": {
+      "type": "mendelian",
+      "default": "Pp",
+      "dominant_allele": "P",
+      "dominant_label": "Royal Armory Polish",
+      "dominant_prompt": "immaculate royal armory polish with crisp metallic reflections",
+      "recessive_label": "Battle-Scarred Veteran Plate",
+      "recessive_prompt": "battle-scarred veteran armor showing sword-nicks, dents, and weathered patina"
+    }
+  }
+}

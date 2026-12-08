@@ -1,0 +1,150 @@
+{
+  "schema_name": "Expanded Arcane & Biomechanical Bloodlines",
+  "base_subject": "fantasy humanoid character, full body portrait",
+  "style_prefix": "photorealistic dark fantasy concept art of a",
+  "style_suffix": "dramatic rim lighting, intricate skin, armor, and arcane textures, sharp focus, atmospheric dark environment, 8k resolution",
+  "negative_prompt": "cartoon, anime, 2D illustration, blurry, deformed hands, extra fingers, extra limbs, text, watermark, cropped, low quality",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "VOID",
+      "trigger_genotype": "zz",
+      "masks_loci": ["SKN", "WNG", "ATR"],
+      "forced_prompt": "ethereal shadow-wraith form composed of swirling black smoke, drifting ash, and dying embers"
+    },
+    {
+      "trigger_locus": "STATUE",
+      "trigger_genotype": "ss",
+      "masks_loci": ["SKN", "EYE"],
+      "forced_prompt": "living ancient temple-golem carved from weathered white marble and inlaid with tarnished gold veins"
+    }
+  ],
+  "loci": {
+    "BLOOD": {
+      "type": "codominant",
+      "default": "VF",
+      "alleles": {
+        "VV": "aristocratic nocturnal vampire warrior with sharp angular features and pointed ears",
+        "FF": "radiant solar-fae champion with elongated elven ears and regal bearing",
+        "II": "ancient frost-jotunn elemental with angular crystalline facial ridges",
+        "DD": "draconic abyssal knight with subtle brow horns and reptilian jaw structure",
+        "CC": "arcane clockwork-cybernetic sentinel with precision-machined brass and obsidian joints",
+        "VF": "vampire and solar-fae hybrid with aristocratic fangs and radiant elven features",
+        "VI": "frost-vampire hybrid with gaunt aristocratic features and sharp crystalline brow ridges",
+        "VD": "draconic vampire lord with swept-back horns, fangs, and regal dark-elven features",
+        "VC": "biomechanical vampire cyborg blending pale aristocratic features with blackened filigree cybernetics",
+        "FI": "solstice-eclipse fae hybrid balancing solar-gold warmth with crystalline frost-elf features",
+        "FD": "dragon-blooded solar fae with swept horns, elven ears, and regal draconic poise",
+        "FC": "clockwork solar-fae construct with ornate golden filigree prosthetics and luminous elven features",
+        "ID": "frost-dragon hybrid with jagged ice-crystal horns and heavy draconic brow",
+        "IC": "cryo-cybernetic construct forged from frosted titanium plates and crystalline conduits",
+        "DC": "biomechanical dragon-knight clad in articulated obsidian-and-brass mechanical plating"
+      }
+    },
+    "SKN": {
+      "type": "codominant",
+      "default": "PA",
+      "alleles": {
+        "PP": "porcelain-pale nocturnal skin with faint dark arcane veins",
+        "AA": "warm sun-bronzed fae skin traced with glowing golden solar filigree",
+        "CC": "pale glacier-blue skin patterned with translucent frost-crystal plates",
+        "SS": "charred obsidian-slate skin embedded with glowing magma-mineral fissures",
+        "MM": "brushed gunmetal and tarnished bronze articulated cybernetic dermal plating",
+        "PA": "ashen alabaster skin traced with glowing ember cracks and golden veins",
+        "PC": "frost-rimed porcelain skin with glowing ice-cyan subcutaneous veins",
+        "PS": "pale slate-gray skin fractured with glowing crimson-orange mineral seams",
+        "PM": "porcelain skin seamlessly grafted with engraved blackened-steel cybernetic plates",
+        "AC": "iridescent opal skin blending warm golden solar lines with frost-blue crystal facets",
+        "AS": "burnished bronze skin cracked open with bright molten-amber mineral veins",
+        "AM": "sun-bronzed skin integrated with ornate gold-and-brass clockwork plating",
+        "CS": "glacier-blue crystalline skin veined with contrasting glowing orange magma fissures",
+        "CM": "frosted silver-blue cybernetic armor plating with glowing cyan cooling conduits",
+        "SM": "charred volcanic-stone skin fused with heavy riveted iron cybernetic plates"
+      }
+    },
+    "WNG": {
+      "type": "codominant",
+      "default": "BF",
+      "alleles": {
+        "BB": "large leathery obsidian bat wings with sharp clawed wing-joints",
+        "FF": "delicate translucent dragonfly fairy wings glowing like molten orange embers",
+        "II": "sculpted wings formed from razor-sharp translucent glacier-ice shards",
+        "DD": "massive armored dragon wings with spiked bone spars and crimson-veined membranes",
+        "MM": "articulated mechanical clockwork wings with brass struts and glowing plasma-blade feathers",
+        "WW": "wingless agile silhouette with ornate shoulder pauldrons",
+        "BF": "skeletal obsidian bat-wing frames spanned by glowing magma-veined gossamer membranes",
+        "BI": "jagged obsidian bat wings encrusted along the edges with sharp glacier-ice crystals",
+        "BD": "heavy clawed demonic-dragon bat wings with thick armored bone ridges",
+        "BM": "leathery obsidian bat wings reinforced with articulated brass-and-iron mechanical struts",
+        "BW": "folded vestigial clawed wing-spurs mounted on sculpted shoulder armor",
+        "FI": "iridescent dragonfly wings woven from glowing amber filaments and frost-crystal lattice",
+        "FD": "dragon-winged fae hybrid with crimson-scaled spars and luminous golden-orange membranes",
+        "FM": "clockwork dragonfly wings with filigree brass frames and glowing neon-amber energy panels",
+        "FW": "delicate glowing lumbar energy-fins sweeping back from the shoulder blades",
+        "ID": "frost-wyrm wings with heavy ice-encrusted dragon spars and crystalline blue membranes",
+        "IM": "mechanical wings forged from frosted steel struts and glowing cyan crystal blades",
+        "IW": "jagged glacier-crystal shoulder shards sweeping upward like folded wings",
+        "DM": "armored cyber-dragon wings with riveted gunmetal spars and glowing plasma membranes",
+        "DW": "heavy spiked draconic shoulder ridges without full wings",
+        "MW": "compact folded mechanical jet-thruster fins mounted between the shoulder blades"
+      }
+    },
+    "EYE": {
+      "type": "mendelian",
+      "default": "Cc",
+      "dominant_allele": "C",
+      "dominant_label": "Crimson Nocturnal Eyes & Fangs",
+      "dominant_prompt": "sharp elongated fangs and glowing crimson irises",
+      "recessive_label": "Luminous Solar-Cyan Eyes",
+      "recessive_prompt": "luminous golden-cyan pupils glowing with inner arcane light"
+    },
+    "HORN": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "swept_obsidian": "crowned with backward-swept ridged obsidian demon horns",
+        "crystal_tiara": "crowned with a jagged crest of translucent glacier-ice crystals",
+        "solar_crown": "wearing an ornate spiked golden-bronze sunburst circlet",
+        "cyber_antennae": "fitted with swept brass-and-steel sensory antennae and brow visor"
+      }
+    },
+    "ATR": {
+      "type": "codominant",
+      "default": "GA",
+      "alleles": {
+        "GG": "wearing ornate Victorian dark velvet and blackened iron filigree armor with ruby inlays",
+        "AA": "draped in layered desert-nomad silk robes woven with glowing gold thread and leather straps",
+        "PP": "clad in heavy articulated obsidian-and-crimson dragonscale plate armor",
+        "CC": "wearing sleek segmented dark-steel biomechanical exosuit armor with glowing conduits",
+        "GA": "wearing charred gold-embroidered silk robes layered beneath blackened iron filigree armor",
+        "GP": "clad in Gothic blackened-iron filigree plate armor reinforced with crimson dragon scales",
+        "GC": "wearing Victorian dark-steel cybernetic armor with ornate brass filigree and velvet cape",
+        "AP": "draped in gold-threaded ceremonial silk sashes over sculpted crimson dragonscale armor",
+        "AC": "wearing flowing dark-silk robes integrated with sleek bronze biomechanical armor plates",
+        "PC": "clad in heavy cybernetic dragonscale exosuit armor with glowing magma-orange power cores"
+      }
+    },
+    "WPN": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "blood_greatsword": "wielding an ornate blackened-iron greatsword with a glowing crimson rune blade",
+        "solar_glaive": "holding a tall gilded polearm glaive tipped with a carved amber crystal blade",
+        "frost_scythe": "carrying a jagged glacier-crystal war scythe with a dark iron shaft",
+        "plasma_halberd": "holding a clockwork brass-and-steel halberd humming with cyan energy"
+      }
+    },
+    "MUT": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "eclipse_crown": "crowned with an ornate metallic eclipse-ring halo behind the head",
+        "clawed_gauntlets": "fitted with elongated razor-sharp metallic talon gauntlets",
+        "tail_blade": "with a long segmented armored tail ending in a sharp metallic spade",
+        "shoulder_crystals": "with clusters of glowing mineral crystals erupting from the shoulder plates"
+      }
+    }
+  }
+}

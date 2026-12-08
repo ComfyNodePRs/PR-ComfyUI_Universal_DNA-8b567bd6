@@ -1,0 +1,98 @@
+{
+  "schema_name": "Dungeon & Royal Treasure Chests",
+  "base_subject": "fantasy treasure chest container artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "closed resting upright in three-quarter front studio view, entire chest from base feet to lid crown completely visible inside frame with clean margins, solid uniform neutral mid-gray background, crisp wood, stone, and metallic reflections, even studio lighting, 8k resolution",
+  "negative_prompt": "open lid, coins spilling out, floor, dungeon room, background scenery, character, hands, text, watermark, multiple chests, cropped, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "CURSE",
+      "trigger_genotype": "cc",
+      "masks_loci": ["BODY", "BAND"],
+      "forced_prompt": "petrified black obsidian and bone-ribbed cursed reliquary chest bound in rusted chains with glowing blood-crimson cracks"
+    }
+  ],
+  "loci": {
+    "STYLE": {
+      "type": "codominant",
+      "default": "IE",
+      "alleles": {
+        "II": "classic heavy rectangular dungeon chest with a curved barrel-vault lid and thick corner brackets",
+        "EE": "graceful pointed-arch elven reliquary coffer with swept leaf-finial lid and slender cabriole legs",
+        "MM": "organic ribbed mimic-beast chest with interlocking serrated bone-tooth lid trim and clawed feet",
+        "CC": "cylindrical armored clockwork vault-coffer with rotating combination gear-wheels and pressure ribs",
+        "PP": "stepped trapezoidal runic stone sarcophagus-chest with heavy beveled capstone lid",
+        "IE": "barrel-vaulted royal chest with pointed gothic-elven arched ribs and sculpted claw feet",
+        "IM": "ironbound dungeon chest reinforced with jagged serrated fang-like iron teeth along the lid seam",
+        "IC": "heavy ironbound chest fitted with a large front-mounted clockwork combination gear-vault door",
+        "IP": "monolithic stone-and-iron coffer combining a beveled trapezoidal base with heavy iron strap hinges",
+        "EM": "sculpted elven-gothic dragon-coffer with sweeping wing-like lid ridges and clawed feet",
+        "EC": "ornate celestial-elven astrolabe coffer with arched filigree lid and rotating brass gear dials",
+        "EP": "temple reliquary coffer blending pointed elven arches with carved stepped stone monolith walls",
+        "MC": "biomechanical clockwork mimic-vault with serrated metallic jaw-teeth and exposed brass gears",
+        "MP": "ancient tomb-guardian coffer carved with stone monolith walls and interlocking tooth-like lid jaws",
+        "CP": "stepped pyramidal clockwork vault-box fitted with rotating brass combination dials"
+      }
+    },
+    "BODY": {
+      "type": "codominant",
+      "default": "WI",
+      "alleles": {
+        "WW": "thick weathered dark oak and ironwood planks with deep natural wood grain",
+        "BB": "engraved celestial bronze and burnished antique brass panels with geometric scrollwork",
+        "OO": "carved jet-black volcanic obsidian stone slabs with razor-clean beveled edges",
+        "JJ": "polished deep imperial emerald-jade stone panels with natural mineral marbling",
+        "II": "aged scrimshaw-carved dragon-bone ivory panels with warm antique patina",
+        "WI": "dark ironwood planks inlaid with pale scrimshaw-carved bone-ivory relief panels",
+        "WB": "rich dark oak chest reinforced with ornate engraved celestial brass plating",
+        "WO": "heavy dark timber chest framed with carved jet-black volcanic obsidian panels",
+        "WJ": "sculpted dark ironwood coffer set with polished imperial emerald-jade plaques",
+        "BO": "black volcanic obsidian chest encased in intricate golden-brass filigree metalwork",
+        "BJ": "polished imperial jade coffer framed in engraved antique celestial bronze bands",
+        "BI": "scrimshaw-carved bone-ivory chest bound in riveted celestial brass straps",
+        "OJ": "contrasting black obsidian and emerald-jade stone slabs fused along gold kintsugi seams",
+        "OI": "alternating panels of jet-black obsidian and pale carved dragon-bone ivory",
+        "JI": "sculpted imperial jade and pale bone-ivory reliquary coffer with delicate carved borders"
+      }
+    },
+    "LOCK": {
+      "type": "lookup",
+      "default": "dragon_clasp",
+      "options": {
+        "iron_padlock": "secured by a heavy forged-iron hasp and oversized antique padlock",
+        "dragon_clasp": "latched by a sculpted metallic dragon-head clasp biting a central lock-ring",
+        "gear_dial": "sealed by an intricate multi-ring brass clockwork combination lock dial",
+        "rune_seal": "locked by a circular engraved arcane rune-medallion glowing with cyan light",
+        "skull_keyhole": "fitted with a heavy gothic horned-skull escutcheon plate and ornate keyhole"
+      }
+    },
+    "TRIM": {
+      "type": "mendelian",
+      "default": "Rr",
+      "dominant_allele": "R",
+      "dominant_label": "Heavy Riveted Corner Straps",
+      "dominant_prompt": "reinforced with thick riveted metallic corner brackets, strap hinges, and side carry-rings",
+      "recessive_label": "Carved Relief Filigree",
+      "recessive_prompt": "detailed with low-relief knotwork carvings and delicate inlaid filigree trim"
+    },
+    "GEM": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "pure sculpted wood, stone, and metal construction without inset gemstones",
+        "sapphire_core": "set above the lock with a faceted glowing electric-cyan sapphire crystal",
+        "ruby_eyes": "inlaid with glowing pigeon-blood crimson ruby cabochons along the lid crest",
+        "amber_sun": "centered around a luminous golden-amber sunstone medallion"
+      }
+    },
+    "WEAR": {
+      "type": "mendelian",
+      "default": "Aa",
+      "dominant_allele": "A",
+      "dominant_label": "Ancient Dungeon Patina",
+      "dominant_prompt": "centuries-old dungeon patina with weathered edges, tarnished metal, and micro-scratches",
+      "recessive_label": "Royal Treasury Mint",
+      "recessive_prompt": "pristine royal treasury preservation with gleaming metal and crisp carved edges"
+    }
+  }
+}

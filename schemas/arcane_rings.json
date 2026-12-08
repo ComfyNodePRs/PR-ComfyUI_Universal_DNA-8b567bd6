@@ -1,0 +1,111 @@
+{
+  "schema_name": "Arcane & Sovereign Rings",
+  "base_subject": "ornate fantasy ring jewelry artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "three-quarter studio macro view showing both the sculpted bezel crown and full circular band completely visible inside frame with clean margins, solid uniform neutral mid-gray background, crisp metallic and gemstone reflections, even studio lighting, 8k resolution",
+  "negative_prompt": "hand, fingers, wearing, knuckle, velvet box, ring stand, display cushion, background scenery, text, watermark, multiple rings, cropped, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "CURSE",
+      "trigger_genotype": "cc",
+      "masks_loci": ["METAL", "STONE"],
+      "forced_prompt": "corroded blackened meteoric-iron ring forged from intertwined barbed thorns and pulsing with glowing blood-crimson cracks"
+    }
+  ],
+  "loci": {
+    "BAND": {
+      "type": "codominant",
+      "default": "SW",
+      "alleles": {
+        "SS": "heavy broad royal signet ring with a flat-topped octagonal seal bezel and thick tapered shoulders",
+        "CC": "sculpted dragon-claw ring where articulated metallic talons wrap around the finger and clutch the setting",
+        "WW": "intricate alternating woven wire-weave band built from braided metallic strands and open filigree lacework",
+        "GG": "mechanical clockwork astrolabe ring featuring rotating engraved outer gear-rings and micro-rivets",
+        "KK": "architectural split-shank cathedral crown ring with arched buttresses rising to a high prong setting",
+        "SC": "clawed royal signet ring featuring sculpted dragon talons gripping a heavy octagonal seal bezel",
+        "SW": "signet ring with a broad flat seal crown transitioning into an intricate woven wire-filigree band",
+        "SG": "clockwork signet ring whose octagonal bezel houses a miniature rotating astrolabe gear dial",
+        "SK": "architectural split-shank signet ring with gothic arches supporting a raised royal seal table",
+        "CW": "woven wire-filigree band intertwined with sculpted metallic dragon claws clutching the centerpiece",
+        "CG": "biomechanical dragon-claw gear ring with riveted clockwork joints along the articulated talons",
+        "CK": "cathedral-claw ring where gothic arched split-shanks terminate in sharp talon prongs holding the crown",
+        "WG": "woven wire-weave band framing a central rotating clockwork gear track",
+        "WK": "delicate alternating wire-filigree split-shank band rising into an airy cathedral crown setting",
+        "GK": "precision-machined clockwork cathedral ring with micro-gear buttresses supporting a high bezel"
+      }
+    },
+    "METAL": {
+      "type": "codominant",
+      "default": "GO",
+      "alleles": {
+        "GG": "burnished 24-karat celestial gold with mirror-polished bevels and warm luster",
+        "PP": "bright platinum and oxidized sterling silver with high-contrast dark engraved recesses",
+        "BB": "antique celestial bronze and brushed brass with rich warm patina",
+        "OO": "carved jet-black volcanic obsidian and blackened Damascus steel",
+        "RR": "warm rose-copper and burnished electrum alloy with satin metallic sheen",
+        "GO": "two-tone blackened Damascus steel and obsidian band inlaid with gleaming celestial gold filigree",
+        "GP": "interlaced 24-karat yellow gold and bright platinum two-tone metalwork",
+        "GB": "burnished celestial gold crown paired with an engraved antique bronze shank",
+        "GR": "warm celestial gold and rose-copper braided two-tone metalwork",
+        "PO": "oxidized sterling silver filigree mounted over a jet-black volcanic obsidian core band",
+        "PB": "bright platinum bezel setting contrasted against a warm antique brass band",
+        "PR": "interwoven bright platinum and warm rose-copper metallic strands",
+        "BO": "blackened volcanic steel band reinforced with riveted antique bronze trim",
+        "BR": "hand-forged antique bronze and burnished copper mixed-metal band",
+        "OR": "jet-black Damascus steel inlaid with glowing rose-copper kintsugi wire seams"
+      }
+    },
+    "STONE": {
+      "type": "lookup",
+      "default": "sapphire_cut",
+      "options": {
+        "none": "solid sculpted metallic signet face without inset gemstones",
+        "sapphire_cut": "set with a deep octagonal step-cut electric-cyan sapphire gemstone",
+        "ruby_cabochon": "crowned with a glowing pigeon-blood crimson ruby cabochon",
+        "emerald_prism": "set with an elongated emerald-cut deep viridian gemstone",
+        "amethyst_star": "housing a faceted royal-amethyst gemstone with sharp star-cut facets",
+        "opal_fire": "inlaid with an iridescent black-opal cabochon flashing cyan, gold, and crimson",
+        "amber_sun": "set with a translucent golden-amber cabochon trapping geometric metallic inclusions"
+      }
+    },
+    "SHLDR": {
+      "type": "lookup",
+      "default": "scrollwork",
+      "options": {
+        "clean": "sleek beveled shoulders with crisp architectural facets",
+        "scrollwork": "flanked on both shoulders by deep-relief acanthus leaf and filigree scrollwork",
+        "serpents": "sculpted with twin coiled miniature serpents wrapping up the shoulders toward the bezel",
+        "side_gems": "accented along each shoulder with a channel-set row of three micro-pavé gemstones",
+        "skulls_horns": "carved with miniature horned gothic skull reliefs on both shoulders"
+      }
+    },
+    "RUNE": {
+      "type": "mendelian",
+      "default": "Rr",
+      "dominant_allele": "R",
+      "dominant_label": "Luminous Inscribed Band Runes",
+      "dominant_prompt": "engraved around the band and inner rim with glowing arcane micro-runes",
+      "recessive_label": "Chiseled Geometric Milgrain",
+      "recessive_prompt": "detailed with fine beaded milgrain borders and chiseled geometric knotwork without glowing light"
+    },
+    "HALO": {
+      "type": "lookup",
+      "default": "none",
+      "options": {
+        "none": "",
+        "beaded_collar": "framed around the main setting by a delicate beaded milgrain halo collar",
+        "spiked_crown": "encircled by a regal spiked tiara-crown bezel rim",
+        "twisted_rope": "bordered by a tightly twisted metallic rope-wire bezel frame"
+      }
+    },
+    "FINISH": {
+      "type": "mendelian",
+      "default": "Pp",
+      "dominant_allele": "P",
+      "dominant_label": "High-Jewelry Mirror Polish",
+      "dominant_prompt": "high-jewelry mirror polish with crisp faceted highlights",
+      "recessive_label": "Ancient Hammered Relic Patina",
+      "recessive_prompt": "hand-hammered ancient artisan texture with darkened oxidized recesses"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_name": "Elemental Scrolls & Arcane Tomes",
+  "base_subject": "fantasy magic scroll or spellbook artifact",
+  "style_prefix": "3D game asset render of a single isolated",
+  "style_suffix": "floating upright in three-quarter studio presentation, entire scroll or tome completely visible inside frame with clean margins, solid uniform neutral mid-gray background, crisp parchment, crystal, and metallic reflections, even studio lighting, 8k resolution",
+  "negative_prompt": "hands, fingers, holding, wizard, desk, table, candle, background scenery, readable English words, watermark, multiple items, cropped, blurry",
+  "epistasis_rules": [
+    {
+      "trigger_locus": "FORBIDDEN",
+      "trigger_genotype": "ff",
+      "masks_loci": ["MAT", "ELEM"],
+      "forced_prompt": "charred blackened ash-parchment and cracked obsidian tome bound in rusted barbed wire and glowing with blood-crimson runes"
+    }
+  ],
+  "loci": {
+    "FORM": {
+      "type": "codominant",
+      "default": "ST",
+      "alleles": {
+        "SS": "partially unrolled ancient vellum spell-scroll mounted on ornate carved roller rods",
+        "CC": "beveled octagonal translucent crystal arcane data-tablet etched with geometric star-circuits",
+        "TT": "thick metal-clasped leather spellbook grimoire with raised spine hubs and corner guards",
+        "PP": "hinged three-panel folding metallic-and-stone triptych rune-slate",
+        "RR": "ornate cylindrical metallic scroll-case reliquary with pierced filigree viewing windows",
+        "ST": "spellbook grimoire featuring a partially unrolled glowing parchment scroll bound across its front cover",
+        "SC": "rolled translucent crystal-sheet scroll capped with engraved metallic end-finials",
+        "SP": "folding triptych frame housing a suspended unrolled vellum rune-scroll in the center",
+        "SR": "ornate filigree scroll-case reliquary with a glowing parchment scroll protruding from its open cap",
+        "CT": "heavy metallic-bound grimoire tome inlaid with a glowing beveled crystal tablet cover",
+        "CP": "hinged three-panel triptych tablet built from beveled translucent crystal and brass frames",
+        "CR": "cylindrical brass-and-crystal reliquary tube housing a suspended faceted arcane crystal prism",
+        "TP": "architectural hinged triptych spell-tome with folding metallic wing-covers",
+        "TR": "heavy chained tome fitted with an integrated cylindrical scroll-reliquary along its spine",
+        "PR": "octagonal reliquary-tablet combining a cylindrical crystal core with folding engraved side-wings"
+      }
+    },
+    "MAT": {
+      "type": "codominant",
+      "default": "PB",
+      "alleles": {
+        "PP": "aged golden-tan dragon-hide vellum parchment with deckled edges and fine grain",
+        "BB": "engraved celestial brass and antique bronze filigree metalwork",
+        "OO": "polished jet-black volcanic obsidian and dark charcoal-dyed leather",
+        "II": "scrimshaw-carved pale dragon-bone ivory and bleached vellum",
+        "JJ": "sculpted deep imperial emerald-jade and viridian-dyed leather",
+        "PB": "aged vellum parchment mounted on ornate engraved celestial brass roller-caps and clasps",
+        "PO": "golden-tan parchment framed in jet-black volcanic obsidian and dark leather bindings",
+        "PI": "warm antique parchment paired with scrimshaw-carved pale bone-ivory rollers and covers",
+        "PJ": "aged vellum scroll bound with deep emerald-jade end-caps and viridian leather straps",
+        "BO": "jet-black volcanic obsidian plates framed in intricate golden-brass filigree",
+        "BI": "scrimshaw-carved bone-ivory covers reinforced with riveted antique brass corners",
+        "BJ": "polished imperial emerald-jade plaques set inside engraved celestial bronze frames",
+        "OI": "high-contrast black obsidian and pale bone-ivory inlaid with gold geometric lines",
+        "OJ": "black volcanic obsidian and emerald-jade stone fused along gold kintsugi seams",
+        "IJ": "sculpted pale bone-ivory and deep imperial jade reliquary binding"
+      }
+    },
+    "ELEM": {
+      "type": "lookup",
+      "default": "cyan_arc",
+      "options": {
+        "none": "inked in classic dark sepia and metallic gold calligraphy without glowing energy",
+        "cyan_arc": "inscribed with luminous electric-cyan arcane glyphs and geometric spell circles",
+        "amber_solar": "glowing with warm golden-amber solar runes and radiant geometric diagrams",
+        "violet_void": "etched with pulsing royal-amethyst eldritch sigils and constellation lines",
+        "emerald_alch": "traced with bright bioluminescent emerald-lime alchemical formulas"
+      }
+    },
+    "SEAL": {
+      "type": "lookup",
+      "default": "wax_ribbon",
+      "options": {
+        "none": "clean unsealed presentation",
+        "wax_ribbon": "bound with a rich crimson silk ribbon and stamped metallic-wax arcane seal",
+        "gem_clasp": "secured by an ornate brass latch set with a glowing faceted gemstone",
+        "chain_lock": "wrapped in a delicate engraved metallic security chain and miniature padlock"
+      }
+    },
+    "FINIAL": {
+      "type": "mendelian",
+      "default": "Dd",
+      "dominant_allele": "D",
+      "dominant_label": "Sculpted Dragon & Spire Finials",
+      "dominant_prompt": "capped with intricate sculpted dragon-head and spiked spire end-finials",
+      "recessive_label": "Clean Beveled Geometric Caps",
+      "recessive_prompt": "finished with sleek faceted octagonal metallic end-caps"
+    }
+  }
+}
